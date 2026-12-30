@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice">
+ <defs>
+  <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b0906"/><stop offset="1" stop-color="#2b1a06"/></linearGradient>
+  <radialGradient id="glow" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffa311" stop-opacity=".45"/><stop offset="1" stop-color="#ffa311" stop-opacity="0"/></radialGradient>
+  <linearGradient id="globe" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffbe55"/><stop offset="1" stop-color="#c77700"/></linearGradient>
+  <clipPath id="gc"><circle cx="930" cy="250" r="150"/></clipPath>
+ </defs>
+ <rect width="1200" height="500" fill="url(#sky)"/>
+ <circle cx="930" cy="250" r="280" fill="url(#glow)"/>
+ <!-- globe -->
+ <circle cx="930" cy="250" r="150" fill="url(#globe)"/>
+ <g clip-path="url(#gc)">
+  <path d="M820 170 C850 150 890 160 900 190 C910 220 870 230 880 260 C890 290 850 300 830 280 C810 260 790 200 820 170Z M960 140 C1000 130 1050 160 1060 200 C1070 240 1030 230 1010 250 C990 270 1000 310 970 320 C940 330 930 290 950 270 C970 250 930 220 940 190 C945 170 950 145 960 140Z M900 330 C930 320 960 340 950 370 C940 400 900 400 890 380 C880 360 885 335 900 330Z" fill="#8a5200" opacity=".75"/>
+  <ellipse cx="930" cy="250" rx="150" ry="52" fill="none" stroke="#fff3dc" stroke-opacity=".35" stroke-width="3"/>
+  <ellipse cx="930" cy="250" rx="62" ry="150" fill="none" stroke="#fff3dc" stroke-opacity=".35" stroke-width="3"/>
+  <path d="M780 250 H1080" stroke="#fff3dc" stroke-opacity=".35" stroke-width="3"/>
+  <circle cx="1010" cy="330" r="150" fill="#000" opacity=".18"/>
+ </g>
+ <path d="M836 140 A150 150 0 0 1 990 112" fill="none" stroke="#ffe2a8" stroke-width="6" stroke-linecap="round" opacity=".7"/>
+ <!-- speech bubble: Hello -->
+ <g>
+  <path d="M600 80 H800 a22 22 0 0 1 22 22 V178 a22 22 0 0 1 -22 22 H690 L655 236 L660 200 H600 a22 22 0 0 1 -22 -22 V102 a22 22 0 0 1 22 -22Z" fill="#f4efe6"/>
+  <text x="700" y="156" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="50" font-weight="800" fill="#111">Hello!</text>
+ </g>
+ <!-- speech bubble: Hola -->
+ <g>
+  <path d="M1000 180 H1150 a20 20 0 0 1 20 20 V268 a20 20 0 0 1 -20 20 H1110 L1118 322 L1080 288 H1000 a20 20 0 0 1 -20 -20 V200 a20 20 0 0 1 20 -20Z" fill="#ffa311"/>
+  <text x="1075" y="250" text-anchor="middle" font-family="Montserrat,Arial,sans-serif" font-size="44" font-weight="800" fill="#111">¡Hola!</text>
+ </g>
+ <!-- small chips: levels -->
+ <g font-family="Montserrat,Arial,sans-serif" font-size="22" font-weight="800" text-anchor="middle">
+  <g opacity=".9"><rect x="560" y="300" width="64" height="40" fill="none" stroke="#ffa311" stroke-width="2"/><text x="592" y="328" fill="#ffa311">A1</text></g>
+  <g opacity=".75"><rect x="640" y="300" width="64" height="40" fill="none" stroke="#ffa311" stroke-width="2"/><text x="672" y="328" fill="#ffa311">B1</text></g>
+  <g opacity=".6"><rect x="720" y="300" width="64" height="40" fill="#ffa311"/><text x="752" y="328" fill="#111">C1</text></g>
+ </g>
+ <!-- faint letters -->
+ <g font-family="Montserrat,Arial,sans-serif" font-weight="800" fill="#ffa311" fill-opacity=".12">
+  <text x="80" y="140" font-size="90">Aa</text>
+  <text x="300" y="110" font-size="60">Ññ</text>
+  <text x="420" y="220" font-size="70">Bb</text>
+  <text x="150" y="250" font-size="50">Éé</text>
+ </g>
+</svg>
