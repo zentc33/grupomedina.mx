@@ -536,9 +536,9 @@ $('#f').addEventListener('submit',e=>{
  const btn=e.submitter;btn.disabled=true;fs.textContent='Enviando tu mensaje…';
  fetch('https://formsubmit.co/ajax/cmedina@grupomedina.mx',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
   body:JSON.stringify({_subject:'Nueva consulta desde la web'+(a?' - '+a:''),_template:'table',_captcha:'false',...(em?{_replyto:em}:{}),Nombre:n,'Teléfono':t||'—','Correo':em||'—','Área':a||'—',Mensaje:m})})
- .then(r=>r.json()).then(d=>{if(d.success!==true&&d.success!=='true')throw 0;
+ .then(r=>r.json()).then(d=>{if(d.success!==true&&d.success!=='true')throw new Error(d.message||'');
    fs.textContent=`¡Gracias, ${n}! Recibimos tu mensaje y te contactaremos pronto.`;fs.style.color='#1a7f37';e.target.reset()})
- .catch(()=>{fs.innerHTML='No pudimos enviarlo. Escríbenos a <a href="mailto:cmedina@grupomedina.mx">cmedina@grupomedina.mx</a> o al 811 654 2603.';fs.style.color='#b00020'})
+ .catch(err=>{console.warn('FormSubmit:',err&&err.message);if(/activat/i.test(err&&err.message||'')){fs.innerHTML='El formulario se está activando. Mientras tanto escríbenos a <a href="mailto:cmedina@grupomedina.mx">cmedina@grupomedina.mx</a> o por WhatsApp al 811 654 2603.';fs.style.color='#b86e00';return}fs.innerHTML='No pudimos enviarlo. Escríbenos a <a href="mailto:cmedina@grupomedina.mx">cmedina@grupomedina.mx</a> o al 811 654 2603.';fs.style.color='#b00020'})
  .finally(()=>{btn.disabled=false});
 });
 $('#yr').textContent=new Date().getFullYear();
